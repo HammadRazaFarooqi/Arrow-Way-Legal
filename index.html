@@ -57,12 +57,14 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 16px;
     }
 
     .brand {
       display: flex;
       align-items: center;
       gap: 12px;
+      min-width: 0;
       text-decoration: none;
       color: var(--primary);
     }
@@ -70,28 +72,16 @@
     .brand-icon {
       width: 44px;
       height: 44px;
+      flex: 0 0 44px;
       border-radius: 12px;
-      background: linear-gradient(135deg, #007AFF 0%, #0051B3 100%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 4px 12px rgba(0, 122, 255, 0.35);
-    }
-
-    .brand-icon svg {
-      width: 24px;
-      height: 24px;
-      fill: none;
-      stroke: #FFFFFF;
-      stroke-width: 2.6;
-      stroke-linecap: round;
-      stroke-linejoin: round;
+      object-fit: cover;
     }
 
     .brand-info h1 {
       font-size: 19px;
       font-weight: 800;
       letter-spacing: -0.3px;
+      line-height: 1.25;
     }
 
     .brand-info span {
@@ -102,6 +92,7 @@
 
     .portal-main {
       max-width: 860px;
+      width: 100%;
       margin: 60px auto 40px;
       padding: 0 24px;
       text-align: center;
@@ -126,6 +117,7 @@
       font-size: 38px;
       font-weight: 800;
       letter-spacing: -1px;
+      line-height: 1.2;
       margin-bottom: 14px;
       color: var(--primary);
     }
@@ -139,7 +131,7 @@
 
     .cards-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 24px;
       text-align: left;
     }
@@ -249,6 +241,7 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
+      max-width: 100%;
       background-color: var(--primary);
       color: #FFFFFF;
       padding: 10px 18px;
@@ -256,6 +249,7 @@
       font-size: 13.5px;
       font-weight: 700;
       text-decoration: none;
+      overflow-wrap: anywhere;
       transition: background-color 0.2s ease;
     }
 
@@ -273,15 +267,98 @@
     }
 
     @media (max-width: 680px) {
+      .header-bar {
+        padding: 14px 18px;
+      }
+
       .cards-grid {
         grid-template-columns: 1fr;
+        gap: 16px;
       }
+
       .portal-title {
         font-size: 30px;
       }
+
+      .portal-main {
+        margin-top: 40px;
+      }
+
       .contact-box {
         flex-direction: column;
         align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 440px) {
+      .header-bar {
+        padding: 12px 14px;
+      }
+
+      .header-container {
+        gap: 8px;
+      }
+
+      .brand {
+        gap: 9px;
+      }
+
+      .brand-icon {
+        width: 40px;
+        height: 40px;
+        flex-basis: 40px;
+      }
+
+      .brand-info h1 {
+        font-size: 17px;
+      }
+
+      .brand-info span {
+        font-size: 11px;
+      }
+
+      .header-container > span {
+        max-width: 88px;
+        text-align: right;
+        line-height: 1.35;
+      }
+
+      .portal-main {
+        margin: 32px auto;
+        padding: 0 16px;
+      }
+
+      .hero-badge {
+        padding: 6px 12px;
+        font-size: 11px;
+      }
+
+      .portal-title {
+        font-size: 27px;
+      }
+
+      .portal-desc {
+        margin-bottom: 30px;
+        font-size: 15px;
+      }
+
+      .legal-card {
+        padding: 24px 20px;
+      }
+
+      .contact-box {
+        margin-top: 32px;
+        padding: 20px;
+      }
+
+      .contact-btn {
+        padding: 10px 12px;
+        font-size: 12px;
+      }
+
+      .footer {
+        padding: 20px 16px;
+        font-size: 12px;
       }
     }
   </style>
@@ -291,12 +368,7 @@
   <header class="header-bar">
     <div class="header-container">
       <a href="index.html" class="brand">
-        <div class="brand-icon">
-          <svg viewBox="0 0 24 24">
-            <line x1="5" y1="12" x2="19" y2="12"></line>
-            <polyline points="12 5 19 12 12 19"></polyline>
-          </svg>
-        </div>
+        <img class="brand-icon" src="play-store-icon.png" alt="Arrow Way app icon" />
         <div class="brand-info">
           <h1>Arrow Way</h1>
           <span>Agile Byte Solutions</span>
