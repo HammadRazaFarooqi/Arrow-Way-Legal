@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms &amp; Conditions - Arrow Way | Agile Byte Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F8FAFC;
+      --card-bg: #FFFFFF;
+      --surface: #F1F5F9;
+      --primary: #0F172A;
+      --secondary: #475569;
+      --muted: #64748B;
+      --accent: #007AFF;
+      --accent-light: #E0F2FE;
+      --accent-glow: rgba(0, 122, 255, 0.12);
+      --border: #E2E8F0;
+      --border-focus: #94A3B8;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.06);
+      --shadow-lg: 0 12px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--primary);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 60px;
+    }
+
+    /* Top Navigation Bar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--primary);
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #007AFF 0%, #0051B3 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(0, 122, 255, 0.3);
+    }
+
+    .brand-icon svg {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: #FFFFFF;
+      stroke-width: 2.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .brand-info h1 {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      line-height: 1.2;
+    }
+
+    .brand-info span {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-link {
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+      color: var(--secondary);
+    }
+
+    .nav-link:hover {
+      background-color: var(--surface);
+      color: var(--primary);
+    }
+
+    .nav-link.active {
+      background-color: var(--accent-light);
+      color: var(--accent);
+    }
+
+    /* Hero Header */
+    .hero {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    .hero-container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--accent-light);
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 16px;
+    }
+
+    .hero-title {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.8px;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .hero-meta {
+      font-size: 14px;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Content Layout */
+    .main-container {
+      max-width: 960px;
+      margin: 40px auto 0;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    /* Sidebar Table of Contents */
+    .toc-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      position: sticky;
+      top: 90px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toc-title {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--muted);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .toc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .toc-link {
+      display: block;
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--secondary);
+      text-decoration: none;
+      transition: all 0.15s ease;
+      line-height: 1.4;
+    }
+
+    .toc-link:hover {
+      background-color: var(--surface);
+      color: var(--accent);
+      transform: translateX(2px);
+    }
+
+    /* Legal Articles Area */
+    .content-area {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .intro-banner {
+      background: linear-gradient(135deg, rgba(0, 122, 255, 0.05) 0%, rgba(224, 242, 254, 0.25) 100%);
+      border: 1px solid var(--accent-light);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      margin-bottom: 32px;
+    }
+
+    .intro-banner p {
+      color: var(--secondary);
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+
+    .terms-section {
+      margin-bottom: 36px;
+      scroll-margin-top: 100px;
+    }
+
+    .terms-section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      color: var(--primary);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      background-color: var(--accent-light);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    p {
+      color: var(--secondary);
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 16px;
+      color: var(--secondary);
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    /* Highlight Card */
+    .notice-card {
+      background: #F8FAFC;
+      border-left: 4px solid var(--accent);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 16px;
+      margin: 18px 0;
+    }
+
+    .notice-card.warning {
+      border-left-color: #F59E0B;
+      background: #FFFBEB;
+    }
+
+    .notice-card p {
+      font-size: 14px;
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Contact Card */
+    .contact-card {
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius-md);
+      padding: 24px;
+      margin-top: 24px;
+    }
+
+    .contact-card h4 {
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: #FFFFFF;
+    }
+
+    .contact-card p {
+      color: #94A3B8;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .contact-email-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--accent);
+      color: #FFFFFF !important;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none !important;
+      transition: background-color 0.2s ease;
+    }
+
+    .contact-email-btn:hover {
+      background-color: #0062CC;
+    }
+
+    /* Footer */
+    .footer {
+      max-width: 960px;
+      margin: 48px auto 0;
+      padding: 24px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+
+    /* Responsive */
+    @media (max-width: 820px) {
+      .main-container {
+        grid-template-columns: 1fr;
+      }
+      .toc-card {
+        display: none;
+      }
+      .content-area {
+        padding: 24px 20px;
+      }
+      .hero-title {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="terms-conditions.html" class="brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </div>
+        <div class="brand-info">
+          <h1>Arrow Way</h1>
+          <span>Agile Byte Solutions</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="privacy-policy.html" class="nav-link">Privacy Policy</a>
+        <a href="terms-conditions.html" class="nav-link active">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Header -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="badge-pill">End User License Agreement</div>
+      <h2 class="hero-title">Terms &amp; Conditions</h2>
+      <div class="hero-meta">
+        <span><strong>Last Updated:</strong> November 17, 2026</span>
+        <span>•</span>
+        <span><strong>Application:</strong> Arrow Way (Android)</span>
+        <span>•</span>
+        <span><strong>Publisher:</strong> Agile Byte Solutions</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Layout -->
+  <main class="main-container">
+
+    <!-- Sticky Table of Contents -->
+    <aside class="toc-card">
+      <div class="toc-title">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+        Contents
+      </div>
+      <ul class="toc-list">
+        <li><a href="#acceptance" class="toc-link">1. Acceptance of Terms</a></li>
+        <li><a href="#license-grant" class="toc-link">2. Limited App License</a></li>
+        <li><a href="#intellectual-property" class="toc-link">3. Intellectual Property</a></li>
+        <li><a href="#gameplay-mechanics" class="toc-link">4. Gameplay, Hints &amp; Rewards</a></li>
+        <li><a href="#ads" class="toc-link">5. Advertisements (AdMob)</a></li>
+        <li><a href="#prohibited-actions" class="toc-link">6. Prohibited Conduct</a></li>
+        <li><a href="#warranty-disclaimer" class="toc-link">7. "As Is" Disclaimer</a></li>
+        <li><a href="#limitation-liability" class="toc-link">8. Limitation of Liability</a></li>
+        <li><a href="#modifications" class="toc-link">9. Game &amp; Terms Updates</a></li>
+        <li><a href="#governing-law" class="toc-link">10. Governing Law</a></li>
+        <li><a href="#contact" class="toc-link">11. Contact Information</a></li>
+      </ul>
+    </aside>
+
+    <!-- Legal Article Area -->
+    <article class="content-area">
+
+      <div class="intro-banner">
+        <p>
+          Welcome to <strong>Arrow Way</strong>! These Terms and Conditions constitute a legally binding agreement between you ("User" or "Player") and <strong>Agile Byte Solutions</strong> ("Company", "we", "us", or "our") governing your access to and use of the Arrow Way mobile application on Android.
+        </p>
+      </div>
+
+      <!-- Section 1 -->
+      <section id="acceptance" class="terms-section">
+        <h3 class="section-title">
+          <span class="section-number">1</span> Acceptance of Terms
+        </h3>
+        <p>
+          By downloading, installing, accessing, or playing <strong>Arrow Way</strong> from the Google Play Store, you confirm that you have read, understood, and agreed to be bound by these Terms and Conditions and our accompanying <a href="privacy-policy.html">Privacy Policy</a>.
+        </p>
+        <p>
+          If you do not agree to all provisions contained herein, you must immediately uninstall the application and discontinue its use.
+        </p>
+      </section>
+
+      <!-- Section 2 -->
+      <section id="license-grant" class="terms-section">
+        <h3 class="section-title">
+          <span class="section-number">2</span> Limited App License (EULA)
+        </h3>
+        <p>
+          Subject to your strict compliance with these Terms, Agile Byte Solutions grants you a personal, non-exclusive, non-transferable, revocable, and non-sublicensable limited license to install and play Arrow Way solely for personal, non-commercial entertainment on compatible Android hardware that you own or control.
+        </p>
+        <p>
+          This license does not convey any title or ownership in or to the game, and no rights are granted other than those explicitly provided.
+        </p>
+      </section>
+
+      <!-- Section 3 -->
+      <section id="intellectual-property" class="terms-section">
+        <h3 class="section-title">
+          <span class="section-number">3</span> Intellectual Property Rights
+        </h3>
+        <p>
+          All assets, visual layouts, arrow designs, algorithmic level generation software, puzzle masks, sound effects, animations, code, graphics, logos, and trademarks associated with <strong>Arrow Way</strong> are the exclusive property of <strong>Agile Byte Solutions</strong> or its licensors:
+        </p>
+        <ul>
+          <li><strong>Trademarks:</strong> "Arrow Way", the Arrow Way logo mark, and the Agile Byte Solutions brand are protected by applicable intellectual property laws.</li>
+          <li><strong>Game Artwork &amp; Mazes:</strong> Handcrafted special puzzle silhouettes and algorithmic solver models are proprietary creative assets.</li>
+          <li><strong>Reservation of Rights:</strong> All rights not expressly granted to you are reserved by Agile Byte Solutions.</li>
+        </ul>
+      </section>
+
+      <!-- Section 4 -->
+      <section id="gameplay-mechanics" class="terms-section">
+        <h3 class="section-title">
+          <span class="section-number">4</span> Gameplay Mechanics, Hints &amp; Rewarded Features
+        </h3>
+        <p>
+          Arrow Way provides logic-based maze escaping gameplay featuring regular progression, 100+ special silhouette challenges, and daily puzzles:
+        </p>
+        <ul>
+          <li><strong>Lives System:</strong> Players receive 3 lives per puzzle attempt. Colliding with blocked arrows deducts lives.</li>
+          <li><strong>Hint System:</strong> Players begin with 3 complimentary in-game hints. When the hint balance is exhausted, players may voluntarily choose to watch a rewarded video advertisement to obtain additional hints or continue a puzzle attempt.</li>
+          <li><strong>No Monetary Value:</strong> In-game lives, hints, stars, and level achievements have no real-world cash value, cannot be redeemed for fiat currency, and cannot be transferred or sold.</li>
+        </ul>
+      </section>
+
+      <!-- Section 5 -->
+      <section id="ads" class="terms-section">
+        <h3 class="section-title">
+          <span class="section-number">5</span> Advertisements &amp; Third-Party Services
+        </h3>
+        <p>
+          Arrow Way is provided free of charge and is supported by digital advertising provided through <strong>Google AdMob</strong> and certified Google Play ad networks:
+        </p>
+        <ul>
+          <li><strong>Ad Formats:</strong> The game displays non-intrusive banner ads at the bottom screen margin, interstitial ads between level clears (every two levels), and voluntary rewarded video ads.</li>
+          <li><strong>Third-Party Content:</strong> Advertisements delivered by third parties are not curated or endorsed by Agile Byte Solutions. Any interaction with advertised third-party products, sites, or services is strictly between you and the respective third-party advertiser.</li>
+        </ul>
+      </section>
+
+      <!-- Section 6 -->
+      <section id="prohibited-actions" class="terms-section">
+        <h3 class="section-title">
+          <span class="section-number">6</span> Prohibited Conduct
+        </h3>
+        <p>
+          You agree not to engage in any of the following unauthorized activities:
+        </p>
+        <ul>
+          <li>Decompiling, reverse engineering, disassembling, or attempting to derive the source code of the application or its bundled assets.</li>
+          <li>Using automated scripts, bots, memory injectors, modded APKs, or cheat engines to bypass gameplay rules or circumvent advertisements.</li>
+          <li>Copying, redistributing, leasing, selling, or creating derivative works of the game or its handcrafted puzzle designs.</li>
+          <li>Removing, altering, or obscuring any proprietary notices, copyright marks, or watermarks within the game.</li>
+        </ul>
+        <div class="notice-card warning">
+          <p>
+            <strong>Violation Notice:</strong> Engaging in prohibited activities immediately revokes your license to use the game and may subject you to civil liability.
+          </p>
+        </div>
+      </section>
+
+      <!-- Section 7 -->
+      <section id="warranty-disclaimer" class="terms-section">
+        <h3 class="section-title">
+          <span class="section-number">7</span> "As Is" and "As Available" Disclaimer
+        </h3>
+        <p>
+          ARROW WAY IS PROVIDED TO YOU ON AN "AS IS" AND "AS AVAILABLE" BASIS, WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE.
+        </p>
+        <p>
+          TO THE MAXIMUM EXTENT PERMITTED UNDER APPLICABLE LAW, AGILE BYTE SOLUTIONS EXPRESSLY DISCLAIMS ALL WARRANTIES, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE OPERATION OF THE GAME WILL BE UNINTERRUPTED, ERROR-FREE, OR FREE FROM HARMFUL COMPONENTS.
+        </p>
+      </section>
+
+      <!-- Section 8 -->
+      <section id="limitation-liability" class="terms-section">
+        <h3 class="section-title">
+          <span class="section-number">8</span> Limitation of Liability
+        </h3>
+        <p>
+          TO THE FULLEST EXTENT PERMITTED BY LAW, IN NO EVENT SHALL AGILE BYTE SOLUTIONS, ITS OFFICERS, DIRECTORS, EMPLOYEES, OR AGENTS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF OR INABILITY TO USE ARROW WAY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+        </p>
+        <p>
+          IN NO EVENT SHALL OUR TOTAL CUMULATIVE LIABILITY EXCEED THE GREATER OF TEN UNITED STATES DOLLARS ($10.00 USD) OR THE AMOUNT YOU ACTUALLY PAID US (IF ANY) THROUGH THE APPLICATION IN THE LAST SIX MONTHS.
+        </p>
+      </section>
+
+      <!-- Section 9 -->
+      <section id="modifications" class="terms-section">
+        <h3 class="section-title">
+          <span class="section-number">9</span> Game &amp; Terms Modifications
+        </h3>
+        <p>
+          Agile Byte Solutions reserves the right to modify, balance, update, suspend, or discontinue any feature, level, or mechanic in Arrow Way at any time without prior liability.
+        </p>
+        <p>
+          We may also update these Terms &amp; Conditions periodically. Continued use of the game after modified terms are posted signifies your binding acceptance of the updated terms.
+        </p>
+      </section>
+
+      <!-- Section 10 -->
+      <section id="governing-law" class="terms-section">
+        <h3 class="section-title">
+          <span class="section-number">10</span> Governing Law &amp; Dispute Resolution
+        </h3>
+        <p>
+          These Terms and your use of Arrow Way shall be governed by and construed in accordance with the applicable laws of your jurisdiction without giving effect to conflict-of-law principles. Any legal dispute or claim shall be resolved amicably through good-faith informal consultation before initiating formal legal proceedings.
+        </p>
+      </section>
+
+      <!-- Section 11 -->
+      <section id="contact" class="terms-section">
+        <h3 class="section-title">
+          <span class="section-number">11</span> Contact Information
+        </h3>
+        <p>
+          If you have questions, feedback, or legal inquiries concerning these Terms &amp; Conditions, please contact us:
+        </p>
+
+        <div class="contact-card">
+          <h4>Agile Byte Solutions</h4>
+          <p>Official Developer &amp; Publisher of Arrow Way</p>
+          <a href="mailto:agilebytesolutions@gmail.com" class="contact-email-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            agilebytesolutions@gmail.com
+          </a>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Agile Byte Solutions. All rights reserved. Arrow Way is a trademark of Agile Byte Solutions.</p>
+  </footer>
+
+</body>
+</html>
+
